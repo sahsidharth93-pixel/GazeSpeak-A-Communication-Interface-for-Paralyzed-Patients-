@@ -1,0 +1,2 @@
+# GazeSpeak-A-Communication-Interface-for-Paralyzed-Patients-
+Paralysis patients face serious difficulties in communicating their basic needs due to loss of mobility and speech. Existing assistive communication systems are often expensive and require specialized hardware, making them inaccessible for many patients. With advancements in computer vision and mobile technology, it is now possible to track eye.
